@@ -9,6 +9,11 @@
 # bind GmsCore's DeviceSettings config provider and then the returned per-setting
 # provider endpoints. Bluetooth metadata + pairing management is currently privileged
 MaestroApp__standalone_mode true
+# Disable the mandatory ToS flow. When enabled (server-side; code default is false),
+# MainActivity intercepts navigation to most settings screens (sound/ANC, touch
+# controls, multipoint, firmware update, etc.) and shows a ToS dialog that launches
+# the add-account flow, since consent can only be recorded with a Google account.
+MaestroApp__enable_mandatory_tos false
 
 [com.google.android.gms]
 # disable AnomalyConfigIntentOperation, which crashes due to unavailable StatsManager
