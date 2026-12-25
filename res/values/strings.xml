@@ -12,6 +12,7 @@
     <string name="play_services_special_permissions_summary">ICC authentication, RCS activation</string>
     <string name="play_store">Play Store</string>
     <string name="android_auto">Android Auto</string>
+    <string name="google_phone">Phone by Google</string>
 <!--    <string name="google_settings">Google services &amp; preferences</string>-->
     <string name="google_settings">Google Settings</string>
     <string name="component_system_settings">%s app info</string>
@@ -174,6 +175,37 @@ The network permission will also be allowed, it’s needed for communication wit
 
     <string name="notif_listener_settings_title">Notification access settings</string>
     <string name="notif_listener_settings_summary">Select which notifications can be accessed by Android Auto</string>
+
+    <string name="gdialer_capture_audio_perm_title">Allow to capture call audio</string>
+    <string name="gdialer_capture_audio_perm_summary">Needed for Hold for Me and Direct My Call</string>
+    <string name="gdialer_capture_audio_perm_confirm">
+"This permission allows Phone by Google to:
+
+• Record phone calls, including the voice of the other party
+• Record audio that is played by other apps
+
+Audio of the other party and of other apps can be recorded even if the Microphone permission is not allowed.
+"
+    </string>
+
+    <string name="gdialer_call_screen_perms_title">Allow permissions for Call Screen</string>
+    <string name="gdialer_call_screen_perms_summary">Includes the permission to capture call audio</string>
+    <string name="gdialer_call_screen_perms_confirm">
+"These permissions allow Phone by Google to:
+
+• Record phone calls, including the voice of the other party
+• Play audio to the other party of a phone call
+• Record audio that is played by other apps
+• Reroute audio playback and audio capture of other apps
+• Manage ongoing phone calls
+• Change mobile network and SIM settings
+
+Audio of the other party and of other apps can be recorded even if the Microphone permission is not allowed.
+"
+    </string>
+
+    <string name="gdialer_app_info_title">Phone by Google app info</string>
+    <string name="gdialer_app_info_summary">App info screen includes standard permission settings</string>
 
     <string name="potential_issues_category">Potential issues</string>
 
