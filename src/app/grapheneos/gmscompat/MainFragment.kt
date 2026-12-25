@@ -75,6 +75,16 @@ class MainFragment : SettingsBasePreferenceFragment() {
             }
         }
 
+        if (checkPackageId(PackageId.G_DIALER_NAME, PackageId.G_DIALER)) {
+            screen.addPref().apply {
+                setTitle(R.string.google_phone)
+                setOnPreferenceClickListener {
+                    navigateWithAnimation(NavRoute.GDialerConfig)
+                    true
+                }
+            }
+        }
+
         screen.addPref().apply {
             title = getString(R.string.google_settings)
             val i = Intent("com.android.settings.action.EXTRA_SETTINGS")

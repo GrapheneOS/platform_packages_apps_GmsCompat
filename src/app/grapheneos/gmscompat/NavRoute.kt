@@ -21,6 +21,9 @@ sealed class NavRoute {
     }
 
     @Serializable
+    data object GDialerConfig : NavRoute()
+
+    @Serializable
     data class PlayServicesConfig(
         val isIccAuthPotentialIssue: Boolean = false
     ) : NavRoute(), DeepLink {
