@@ -39,6 +39,12 @@ Passkeys__client_data_hash_override_for_security_keys true
 # in the module.
 45751209 false
 
+[com.google.android.gms.locationsharingreporter]
+# PeriodicReporterMaintenanceService is a part of location sharing. It requests location updates, which
+# fails with a SecurityException when GmsCore doesn't have the Location permission. GmsCore's task
+# scheduler then rethrows the exception, which crashes the persistent process.
+PeriodicLocationReportingFeature__enable_periodic_maintenance_task perms-none-of android.permission.ACCESS_COARSE_LOCATION false
+
 [com.google.android.gms.personalsafety]
 # requires privileged LOCK_DEVICE permission, though other Phenotype flags can also make it fallback
 # to DevicePolicyManager lockNow
